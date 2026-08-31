@@ -1,6 +1,6 @@
 # fanuc
 
-*[中文版](Chinese/Index)*
+*[中文版](Chinese)*
 
 Setup and protocol documentation for this project. Two top-level
 entry points, each an index into a section split by topic:
@@ -10,7 +10,7 @@ entry points, each an index into a section split by topic:
 | [Controller Setup](Controller-Setup) | One-time ROBOGUIDE virtual controller setup, in order: prerequisites, server tags, loading the driver, running it, verifying |
 | [Protocol](Protocol) | The MAPPDK wire protocol: command tables, field widths, error messages, driver limits, the two connections, and how to extend the driver |
 
-Everything here is English. [the Chinese version](Chinese/Index) is the same content in
+Everything here is English. [the Chinese version](Chinese) is the same content in
 Traditional Chinese, with matching page names and structure under a
 `Chinese/` prefix.
 
