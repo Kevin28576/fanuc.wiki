@@ -11,8 +11,8 @@ Two independent KAREL programs run on the controller:
 
 Comparing the two source files side by side, the main loop is
 identical, both call the same `HANDLE_CMD`, and both support the
-[upstream commands](Protocol/Commands-Upstream) and
-[extended commands](Protocol/Commands-Extended) in the tables above. Only
+[upstream commands](Protocol-Commands-Upstream) and
+[extended commands](Protocol-Commands-Extended) in the tables above. Only
 three things differ:
 
 - tag and port

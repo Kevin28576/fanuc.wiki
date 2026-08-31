@@ -46,7 +46,7 @@ deciding which directive can be dropped.
 
 This limit is also why the RDO access-range check lives in Python
 rather than KAREL, see
-[driver limits](Protocol/Driver-Limits#rdo-out-of-range-aborts-the-whole-server).
+[driver limits](Protocol-Driver-Limits#rdo-out-of-range-aborts-the-whole-server).
 
 ## Not done yet (deferred)
 
@@ -65,11 +65,11 @@ on its own.
 Writing numeric system variables, string register `SR[n]`, and the
 joint-type position register are already in `mappdk_ext.kl`
 (`setsysvarnum`/`getsreg`/`setsreg`/`getjpreg`/`setjpreg`, see
-[extended commands](Protocol/Commands-Extended)), all verified on real
+[extended commands](Protocol-Commands-Extended)), all verified on real
 hardware. Reading alarm history was tried; the `ERR_DATA` approach
 hasn't found a working method yet, and it's fallen back to reading
 only the most recent alarm, see
-[debugging notes](Protocol/Debugging-Notes#alarm-history-cant-be-read).
+[debugging notes](Protocol-Debugging-Notes#alarm-history-cant-be-read).
 
 ---
 *Last updated: 2026-08-31*

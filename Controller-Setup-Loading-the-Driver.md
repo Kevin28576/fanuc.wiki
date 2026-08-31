@@ -62,7 +62,7 @@ Entries marked `PC` are compiled KAREL and only show up under the
 `KAREL Programs` category; the rest are TP programs and show up under
 `TP Programs`.
 
-Done loading? Continue to [running it](Controller-Setup/Running).
+Done loading? Continue to [running it](Controller-Setup-Running).
 
 ---
 *Last updated: 2026-08-31*

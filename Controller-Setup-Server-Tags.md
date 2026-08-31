@@ -1,7 +1,7 @@
 # Setting up server tags
 
 Already been through the prerequisites? See
-[prerequisites](Controller-Setup/Prerequisites) (including the note there about
+[prerequisites](Controller-Setup-Prerequisites) (including the note there about
 these English menu labels being unverified against a real screen).
 
 ## S8 (main connection, always required)
@@ -24,7 +24,7 @@ then `ACTION` → `START`.
 Same steps as S8, select `S7`, port `18736`.
 
 If you don't need S7 (most use cases don't), skip this whole section
-and go straight to [loading the driver](Controller-Setup/Loading-the-Driver).
+and go straight to [loading the driver](Controller-Setup-Loading-the-Driver).
 
 ## `$HOSTS_CFG` doesn't need editing on either
 
@@ -68,9 +68,9 @@ won't open:
    save it once with `fanuc connect set --port 12345`.
 
 Mismatched port behaves exactly like a mismatched tag: `WinError
-10061`, port not `LISTENING`, see [verifying](Controller-Setup/Verifying).
+10061`, port not `LISTENING`, see [verifying](Controller-Setup-Verifying).
 
-Done? Continue to [loading the driver](Controller-Setup/Loading-the-Driver).
+Done? Continue to [loading the driver](Controller-Setup-Loading-the-Driver).
 
 ---
 *Last updated: 2026-08-31*

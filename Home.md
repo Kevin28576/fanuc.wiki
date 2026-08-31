@@ -10,9 +10,9 @@ entry points, each an index into a section split by topic:
 | [Controller Setup](Controller-Setup) | One-time ROBOGUIDE virtual controller setup, in order: prerequisites, server tags, loading the driver, running it, verifying |
 | [Protocol](Protocol) | The MAPPDK wire protocol: command tables, field widths, error messages, driver limits, the two connections, and how to extend the driver |
 
-Everything here is English. [the Chinese version](Chinese) is the same content in
-Traditional Chinese, with matching page names and structure under a
-`Chinese/` prefix.
+Everything here is English. [The Chinese version](Chinese) is the
+same content in Traditional Chinese, with matching page names and
+structure, each prefixed with `Chinese-`.
 
 If you're new to the project, start with the top-level
 [README](https://github.com/Kevin28576/fanuc/blob/main/README.md)

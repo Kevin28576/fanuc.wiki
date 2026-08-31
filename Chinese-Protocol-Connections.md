@@ -10,7 +10,7 @@
 | `MAPPDK_LOGGER` | S7 | 18736 | `protocol.LOGGER_PORT` |
 
 把兩支原始碼對照著看，主迴圈完全一樣，都呼叫同一個 `HANDLE_CMD`，
-[上游指令](Chinese/Protocol/Commands-Upstream)、[擴充指令](Chinese/Protocol/Commands-Extended)
+[上游指令](Chinese-Protocol-Commands-Upstream)、[擴充指令](Chinese-Protocol-Commands-Extended)
 兩邊都支援。差別只有三個：
 
 - tag 和 port 不同
@@ -20,7 +20,7 @@
 所以 logger 這個名字有點誤導，它不寫 log。用途是第二條連線：主連線
 （S8）送 `movej` 之後會阻塞，這時可以從 logger（S7）查位置，軌跡記錄
 （`MotionTracer`）就是這樣做的。只用單一連線的話，S7 可以不設，見
-[控制器端設定](Chinese/Controller-Setup)。
+[控制器端設定](Chinese-Controller-Setup)。
 
 ---
 *最後更新：2026-08-31*

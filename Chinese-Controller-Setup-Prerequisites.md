@@ -4,7 +4,7 @@ ROBOGUIDE 虛擬控制器的一次性設定，設定存在 workcell 裡，之後
 只要跑 MAPPDK，不用重設。
 
 TP 的選單語言跟著控制器本身的設定走。這份文件假設 TP 是繁體中文模式；
-英文版（[Prerequisites](Controller-Setup/Prerequisites)）
+英文版（[Prerequisites](Controller-Setup-Prerequisites)）
 假設的是 TP 設成英文模式，兩邊選單名稱各自對照各自的語言。
 
 TP 選單用詞各版本略有出入（例如 `裝載` / `加載`）。系統變數名稱不論
@@ -40,7 +40,7 @@ UFRAME/UTOOL。driver 是同步阻塞的，主連線送出移動指令後會卡�
 options 更新，進 virtual robot edit wizard 把兩個選項加進去。這步
 沒辦法繞過，選項沒裝，後面所有步驟都做不了。
 
-確認完，繼續看[伺服器 tag 設定](Chinese/Controller-Setup/Server-Tags)。
+確認完，繼續看[伺服器 tag 設定](Chinese-Controller-Setup-Server-Tags)。
 
 ---
 *最後更新：2026-08-31*

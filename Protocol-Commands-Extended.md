@@ -54,7 +54,7 @@ of a dedicated routine per variable.
 parameter formally looks like an input sequence number, but testing
 showed passing different numbers in always returns the same entry; the
 full debugging story behind this is in
-[debugging notes](Protocol/Debugging-Notes#alarm-history-cant-be-read). That
+[debugging notes](Protocol-Debugging-Notes#alarm-history-cant-be-read). That
 approach has since been removed; to see full alarm history, go
 directly to the TP's `報警` → `履歷` screen for now.
 
@@ -106,7 +106,7 @@ path due to a configuration switch, and `chkpos` can't catch that.
 ## `getjpreg` / `setjpreg`
 
 The first version hung outright during real-hardware testing; the fix
-is in [debugging notes](Protocol/Debugging-Notes#getjpreg-hung-in-its-first-version).
+is in [debugging notes](Protocol-Debugging-Notes#getjpreg-hung-in-its-first-version).
 
 ---
 *Last updated: 2026-08-31*

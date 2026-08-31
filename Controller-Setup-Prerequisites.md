@@ -6,7 +6,7 @@ boot, no need to redo any of this.
 
 The TP's menu language follows whatever the controller is set to.
 This document assumes English menus; the Traditional Chinese version
-of this document ([開始之前](Chinese/Controller-Setup/Prerequisites))
+of this document ([開始之前](Chinese-Controller-Setup-Prerequisites))
 assumes Traditional Chinese menus instead, matching that TP's actual
 setting.
 
@@ -56,7 +56,7 @@ this robot in ROBOGUIDE, and add both options in the virtual robot
 edit wizard. There's no way around this step; without the options
 installed, nothing after this works.
 
-Confirmed both? Continue to [server tags](Controller-Setup/Server-Tags).
+Confirmed both? Continue to [server tags](Controller-Setup-Server-Tags).
 
 ---
 *Last updated: 2026-08-31*

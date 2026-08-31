@@ -18,7 +18,7 @@ the program, and the TP shows `PROG-048 Released [SHIFT] key`.
 2: RUN MAPPDK_LOGGER
 ```
 
-Using only S8, delete line 2, and [server tag setup](Controller-Setup/Server-Tags)
+Using only S8, delete line 2, and [server tag setup](Controller-Setup-Server-Tags)
 doesn't need S7 either.
 
 On a successful start, the TP shows `MAPPDK SERVER started.` and the
@@ -45,7 +45,7 @@ would need the official FANUC manual or factory support to settle. For
 now this stays a manual `CYCLE START`, stable and zero-risk, at the
 cost of a few extra seconds after boot.
 
-Started it? Continue to [verifying](Controller-Setup/Verifying) that it actually
+Started it? Continue to [verifying](Controller-Setup-Verifying) that it actually
 connects.
 
 ---

@@ -17,7 +17,7 @@ SHIFT，手一放程式就中止，TP 會跳出 `PROG-048 運行時放開了[Shi
 2: RUN MAPPDK_LOGGER
 ```
 
-只用 S8 的話，把第 2 行刪掉，[server tag 設定](Chinese/Controller-Setup/Server-Tags) 那邊也就
+只用 S8 的話，把第 2 行刪掉，[server tag 設定](Chinese-Controller-Setup-Server-Tags) 那邊也就
 不用設 S7。
 
 啟動成功的話，TP 畫面會出現 `MAPPDK SERVER started.`，狀態變 `執行中`。
@@ -38,7 +38,7 @@ SHIFT，手一放程式就中止，TP 會跳出 `PROG-048 運行時放開了[Shi
 手冊或原廠支援才能確定。目前維持手動 `CYCLE START`，穩定、零風險，
 代價只是開機後多花幾秒鐘按一下。
 
-啟動後，繼續看[驗證](Chinese/Controller-Setup/Verifying)確認真的連得上。
+啟動後，繼續看[驗證](Chinese-Controller-Setup-Verifying)確認真的連得上。
 
 ---
 *最後更新：2026-08-31*
