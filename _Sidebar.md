@@ -1,4 +1,4 @@
-**[Home](Home)** ([中文](zh/Home))
+**[Home](Home)** ([中文](zh/Index))
 
 **Controller Setup**
 - [Overview](Controller-Setup)
