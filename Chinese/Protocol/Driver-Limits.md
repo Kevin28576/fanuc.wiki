@@ -8,7 +8,7 @@
 | server tag 只取 1 個字元 | `mappdk_comm.kl`，`OPEN_COMM` 組 tag 字串那段 | 只能用 S1 到 S9 |
 | `setsysvar` 只吃 T/F | `mappdk_cmd.kl` 的 `SET_SYS_VAR` | 數值型系統變數要用 `setsysvarnum`（擴充指令） |
 | 回應是 `STRING[254]` | `mappdk_server.kl`，`resp` 變數宣告 | 單次回應長度上限 |
-| 單一連線、同步阻塞 | `mappdk_server.kl`，`OPEN_COMM`/主迴圈 | 一支 server 同時只能接一個客戶端；動作指令會卡到動作完成。第二條連線用 logger，見[兩條連線](zh/Protocol/Connections) |
+| 單一連線、同步阻塞 | `mappdk_server.kl`，`OPEN_COMM`/主迴圈 | 一支 server 同時只能接一個客戶端；動作指令會卡到動作完成。第二條連線用 logger，見[兩條連線](Chinese/Protocol/Connections) |
 | `DIN[]` 對使用者程式唯讀 | KAREL 語言層級 | 沒辦法從使用者 KAREL 程式寫入/模擬 DI，編譯期就被 ktrans 擋下，跟有沒有開 TP 的 SIM 模式無關，這條路已經放棄，見下方 |
 
 ## DI 沒辦法寫入/模擬
@@ -41,7 +41,7 @@ PRIO-002 端口號不正確
 
 要按 RESET 再重跑 MAPPDK 才能恢復。KAREL 那邊擋不掉，`GET_PORT_VAL`
 需要 `io_rdo` 常數，而加上 `IOSETUP` 環境之後會超出 ktrans 對指示詞加
-環境總數的上限（見[擴充 driver](zh/Protocol/Extending-the-Driver#environment-的坑)）。
+環境總數的上限（見[擴充 driver](Chinese/Protocol/Extending-the-Driver#environment-的坑)）。
 所以上限放在 Python：`protocol.MAX_RDO_NUM` 預設 8，也可以在建構
 `FanucRobot` 時傳 `max_rdo` 調整。DI 和 DO 也有同樣的風險。
 

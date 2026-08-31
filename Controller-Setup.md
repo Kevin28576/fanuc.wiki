@@ -1,6 +1,6 @@
 # Controller setup
 
-*[中文版](zh/Controller-Setup)*
+*[中文版](Chinese/Controller-Setup)*
 
 One-time setup for the ROBOGUIDE virtual controller, done in order:
 

@@ -6,7 +6,7 @@ boot, no need to redo any of this.
 
 The TP's menu language follows whatever the controller is set to.
 This document assumes English menus; the Traditional Chinese version
-of this document ([開始之前](zh/Controller-Setup/Prerequisites))
+of this document ([開始之前](Chinese/Controller-Setup/Prerequisites))
 assumes Traditional Chinese menus instead, matching that TP's actual
 setting.
 

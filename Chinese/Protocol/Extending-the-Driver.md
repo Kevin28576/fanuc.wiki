@@ -34,7 +34,7 @@
 哪個指示詞可以捨棄。
 
 這個上限也是 RDO 存取範圍檢查放在 Python 而不是 KAREL 的原因，見
-[driver 的限制](zh/Protocol/Driver-Limits#rdo-超界會讓整支-server-中止)。
+[driver 的限制](Chinese/Protocol/Driver-Limits#rdo-超界會讓整支-server-中止)。
 
 ## 還沒做的（暫緩）
 
@@ -48,9 +48,9 @@ RESET」這套方法在實機上試。要重啟這項，需要先有查證過的
 
 寫數值型系統變數、字串暫存器 `SR[n]`、關節型位置暫存器這三項已經寫在
 `mappdk_ext.kl`（`setsysvarnum`/`getsreg`/`setsreg`/`getjpreg`/
-`setjpreg`，見[擴充指令](zh/Protocol/Commands-Extended)），全部都已經在實機
+`setjpreg`，見[擴充指令](Chinese/Protocol/Commands-Extended)），全部都已經在實機
 驗證過。讀警報歷史試過，`ERR_DATA` 那個做法目前沒找到能用的方式，
-已經退回只能讀最近一筆，見[疑難排解](zh/Protocol/Debugging-Notes#警報歷史讀不到)。
+已經退回只能讀最近一筆，見[疑難排解](Chinese/Protocol/Debugging-Notes#警報歷史讀不到)。
 
 ---
 *最後更新：2026-08-31*

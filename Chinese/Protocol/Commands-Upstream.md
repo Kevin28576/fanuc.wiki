@@ -8,8 +8,8 @@
 | `curpos` | 無 | `x=..,y=..,z=..,w=..,p=..,r=..` | `get_curpos()` |
 | `curjpos` | 無 | `j=..,j=..`（沒有的軸是 `j=none`）| `get_curjpos()` |
 | `ins_pwr` | 無 | kW | `get_ins_power()` |
-| `movej` | 見[傳輸格式](zh/Protocol/Wire-Format#動作指令的欄位寬度) | `success` | `move("joint", ...)` |
-| `movep` | 見[傳輸格式](zh/Protocol/Wire-Format#動作指令的欄位寬度) | `success` | `move("pose", ...)` |
+| `movej` | 見[傳輸格式](Chinese/Protocol/Wire-Format#動作指令的欄位寬度) | `success` | `move("joint", ...)` |
+| `movep` | 見[傳輸格式](Chinese/Protocol/Wire-Format#動作指令的欄位寬度) | `success` | `move("pose", ...)` |
 | `mappdkcall` | `:<程式名>` | `success` | `call_prog()` |
 | `getrdo` | `:<n>` | `0` / `1` | `get_rdo()` |
 | `setrdo` | `:<n>:<true\|false>` | `success` | `set_rdo()` |
@@ -19,7 +19,7 @@
 | `exit` | 無 | `success`，然後斷線 | 用 `disconnect()` |
 
 `setsysvar` 只吃布林（`T`/`F`），數值型系統變數要用擴充指令
-`setsysvarnum`，見[擴充指令](zh/Protocol/Commands-Extended)。
+`setsysvarnum`，見[擴充指令](Chinese/Protocol/Commands-Extended)。
 
 ---
 *最後更新：2026-08-31*

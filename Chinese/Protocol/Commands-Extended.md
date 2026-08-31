@@ -45,7 +45,7 @@ Python 這邊用 `int` / `float` 區分，不做正規化。
 
 **只能讀最近一筆，讀不到歷史。** `ERR_DATA` 的參數形式上是輸入序號，
 但實測傳不同序號進去，回來的都是同一筆，跟這個做法有關的完整除錯
-經過見[疑難排解](zh/Protocol/Debugging-Notes#警報歷史讀不到)。目前這個做法
+經過見[疑難排解](Chinese/Protocol/Debugging-Notes#警報歷史讀不到)。目前這個做法
 已經拿掉，要看完整警報歷史，現階段直接去 TP 的 `報警` → `履歷` 畫面。
 
 訊息可能含逗號，所以放最後一欄，解析時只切前五個逗號。`ERR_DATA`
@@ -87,7 +87,7 @@ J2/J3 這類機構耦合限制都會一併考慮，是控制器自己的判斷�
 ## `getjpreg` / `setjpreg`
 
 第一版實機測試時整個卡住過，修法見
-[疑難排解](zh/Protocol/Debugging-Notes#getjpreg-第一版卡住)。
+[疑難排解](Chinese/Protocol/Debugging-Notes#getjpreg-第一版卡住)。
 
 ---
 *最後更新：2026-08-31*

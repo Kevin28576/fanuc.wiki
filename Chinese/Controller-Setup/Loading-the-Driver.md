@@ -54,7 +54,7 @@ MAPPDK_SERVER  PC
 標 `PC` 的是 KAREL 編譯產物，只會出現在 `KAREL程序` 分類；其他幾支
 是 TP 程序，會出現在 `TP程序` 分類。
 
-載完，繼續看[執行](zh/Controller-Setup/Running)。
+載完，繼續看[執行](Chinese/Controller-Setup/Running)。
 
 ---
 *最後更新：2026-08-31*

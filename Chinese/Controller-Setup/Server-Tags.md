@@ -1,6 +1,6 @@
 # 設定 server tag
 
-前置需求看過了嗎？見[開始之前](zh/Controller-Setup/Prerequisites)。
+前置需求看過了嗎？見[開始之前](Chinese/Controller-Setup/Prerequisites)。
 
 ## S8（主連線，一定要設）
 
@@ -21,7 +21,7 @@
 跟 S8 一樣的步驟，選 `S7`，端口填 `18736`。
 
 不需要 S7 的話（大部分情境都不需要），這一段可以整段跳過，直接看
-[載入 driver](zh/Controller-Setup/Loading-the-Driver)。
+[載入 driver](Chinese/Controller-Setup/Loading-the-Driver)。
 
 ## 兩邊都不用改 `$HOSTS_CFG`
 
@@ -58,9 +58,9 @@ driver 在建立連線時會自己用 `SET_VAR` 寫 `$SERVER_PORT`，要手動�
    就好。
 
 port 對不起來，症狀跟 tag 對不起來一樣：`WinError 10061`、port 沒
-`LISTENING`，見[驗證](zh/Controller-Setup/Verifying)。
+`LISTENING`，見[驗證](Chinese/Controller-Setup/Verifying)。
 
-設定完，繼續看[載入 driver](zh/Controller-Setup/Loading-the-Driver)。
+設定完，繼續看[載入 driver](Chinese/Controller-Setup/Loading-the-Driver)。
 
 ---
 *最後更新：2026-08-31*

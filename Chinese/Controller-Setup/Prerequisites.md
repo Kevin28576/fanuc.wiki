@@ -40,7 +40,7 @@ UFRAME/UTOOL。driver 是同步阻塞的，主連線送出移動指令後會卡�
 options 更新，進 virtual robot edit wizard 把兩個選項加進去。這步
 沒辦法繞過，選項沒裝，後面所有步驟都做不了。
 
-確認完，繼續看[伺服器 tag 設定](zh/Controller-Setup/Server-Tags)。
+確認完，繼續看[伺服器 tag 設定](Chinese/Controller-Setup/Server-Tags)。
 
 ---
 *最後更新：2026-08-31*

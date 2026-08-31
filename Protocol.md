@@ -1,6 +1,6 @@
 # MAPPDK protocol
 
-*[中文版](zh/Protocol)*
+*[中文版](Chinese/Protocol)*
 
 What strings Python sends the controller, checked against the KAREL
 source in `driver/`. Split into the following, by topic:
